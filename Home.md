@@ -1,4 +1,4 @@
-Welcome to the DE10-nano-Calculator wiki!
+Welcome to the DE10-lite-Calculator wiki!
 
 -If you're interested in learning how to implement a NIOSII processor QUICKLY AND PROPERLY, then please watch this video:
 https://www.youtube.com/watch?v=yEtVLTB4hM4&list=PLF_512MjNIDd4U0kInL-GFw6l8BC6E1NK&index=2&t=0s
